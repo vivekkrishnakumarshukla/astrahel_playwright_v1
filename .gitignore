@@ -1,0 +1,16 @@
+.venv/
+__pycache__/
+*.pyc
+node_modules/
+playwright-report/
+test-results/
+.qa-cache/
+.env
+.DS_Store
+# Durable memory database is tracked; transient SQLite sidecars are not.
+astraheal_memory.sqlite3-wal
+astraheal_memory.sqlite3-shm
+
+# Optional Graphify generated artifacts
+graphify-out/
+graph.json
